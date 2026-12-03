@@ -21,7 +21,7 @@ jobs:
           bundler-cache: true
       - name: Setup ImageMagick
         run: |
-          sudo apt-get update && sudo apt-get install -y imagemagick libheif-plugin-aomenc heif-gdk-pixbuf librsvg2-bin
+          sudo apt-get update && sudo apt-get install -y imagemagick inkscape libheif-plugin-aomenc heif-gdk-pixbuf librsvg2-bin
           magick -list format | grep SVG
           echo 'BEFORE'
           POLICY_FILE="/etc/ImageMagick-7/policy.xml"
