@@ -1,1 +1,21 @@
-{}
+{
+  "telegram": {
+    "config": {
+      "method": "telegram",
+      "chat_id": "@shikhalev_blog"
+    },
+    "posts": {
+      "_posts/blog/2026/2026-12-12-channels-nov.md": {
+        "url": "https://shikhalev.github.io/life/2026/12/channels-nov.html",
+        "date": "2026/12/12",
+        "title": "Tg: ноябрь 2026",
+        "description": "Подборка наблюдений за ноябрь",
+        "categories": [
+          "жизнь",
+          "природа",
+          "веб"
+        ]
+      }
+    }
+  }
+}
