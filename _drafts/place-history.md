@@ -13,7 +13,7 @@ image: _src/2026/09/his/nakarte-me-2.png
 is_images:
   seo_image:
     crop: 1593x836+132+777
-published: false
+# published: false
 ---
 
 {: style="border-radius:10px;" }
