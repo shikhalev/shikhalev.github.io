@@ -8,3 +8,5 @@ vendor
 tmp/
 .is-images-cache/
 *_struct.md
+dump.sh
+dump.md
